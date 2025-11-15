@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Dash - Subscription Management for Small Business</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+        }
+        
+        body {
+            padding: 0;
+            margin: 0;
+            background: #374151;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: #374151;
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: white;
+        }
+        
+        .team-photo {
+            max-width: 800px;
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            margin: 2rem auto;
+        }
+        
+        .section {
+            padding: 4rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .value-prop {
+            background: #374151;
+            color: white;
+        }
+        
+        .value-prop h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: white;
+        }
+        
+        .value-prop p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #f3f4f6;
+        }
+        
+        .team {
+            background: #374151;
+        }
+        
+        .team h2 {
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: white;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .team-member {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+        
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 1rem;
+            display: block;
+            border: 4px solid #e2e8f0;
+        }
+        
+        .team-member h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: #1e293b;
+        }
+        
+        .team-member .role {
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+        
+        .team-member p {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #475569;
+            margin-bottom: 1rem;
+        }
+        
+        .team-member a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .team-member a:hover {
+            color: var(--primary-hover);
+            text-decoration: underline;
+        }
+        
+        .startup-weekend {
+            background: #fef3c7;
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem auto;
+            max-width: 800px;
+        }
+        
+        .startup-weekend h3 {
+            color: #92400e;
+            margin-bottom: 1rem;
+        }
+        
+        .startup-weekend a {
+            color: #92400e;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 1.1rem;
+        }
+        
+        .startup-weekend a:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            background: #374151;
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>One Dash</h1>
+        <img src="assets/team.jpg" alt="One Dash Team" class="team-photo">
+    </div>
+
+    <section class="section value-prop">
+        <h2>What do we want to build?</h2>
+        <p>
+            Small businesses don't know what they're really spending on subscriptions — leading to forgotten, duplicate, and oversized SaaS costs. We're building a tool that connects to existing systems, automatically scans invoices and expenses, and shows every subscription in one live dashboard. It highlights wasted spend and lets users cancel, downgrade, or consolidate instantly — saving money with zero manual work.
+        </p>
+    </section>
+
+    <section class="section team">
+        <h2>Who are we?</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="assets/karthiknayak.jpeg" alt="Karthik Nayak">
+                <h3>Karthik Nayak</h3>
+                <div class="role">Tech Sales Professional</div>
+                <p>Tech sales professional with 7+ years of experience supporting mid-market and enterprise growth across AU and NZ, with expertise in SaaS, cloud, open-source, and emerging technologies.</p>
+                <a href="https://www.linkedin.com/in/karthiknayakv/" target="_blank">LinkedIn Profile →</a>
+            </div>
+
+            <div class="team-member">
+                <img src="assets/robertoallende.jpg" alt="Roberto Allende">
+                <h3>Roberto Allende</h3>
+                <div class="role">Software Engineer - Team Lead</div>
+                <p>I design, lead, and deliver systems—technical and human—that turn potential into progress. With experience spanning cloud-native platforms and team coaching, I work at the intersection of engineering and leadership, where innovation drives meaningful outcomes.</p>
+                <a href="https://www.linkedin.com/in/robertoallende/" target="_blank">LinkedIn Profile →</a>
+            </div>
+
+            <div class="team-member">
+                <img src="assets/jermainebasio.jpeg" alt="Jermaine Basio">
+                <h3>Jermaine Basio</h3>
+                <div class="role">Senior Advisor in Public Sector</div>
+                <p>He is an information management professional who ensures that information is organized, governed, and used to improve operations and decision-making. With seven years of enterprise training experience, he applies modern instructional design to build engaging, effective learning frameworks that deliver measurable results.</p>
+                <a href="https://www.linkedin.com/in/jermaine-basio-31981618a/" target="_blank">LinkedIn Profile →</a>
+            </div>
+
+            <div class="team-member">
+                <img src="assets/jeroaz.jpeg" alt="Jero Allende Zarazaga">
+                <h3>Jero Allende Zarazaga</h3>
+                <div class="role">High College Student - Football Venue Manager</div>
+                <p>2025 Startup Weekend Wellington Participant.</p>
+                <a href="https://www.linkedin.com/in/jero-allende-zarazaga-73a787359/" target="_blank">LinkedIn Profile →</a>
+            </div>
+
+            <div class="team-member">
+                <h3>Iñaki Robles</h3>
+                <div class="role">High College Student</div>
+            </div>
+        </div>
+
+        <div class="startup-weekend">
+            <h3>🚀 2025 Startup Weekend Wellington Participants</h3>
+            <a href="https://portal.startupwellington.com/" target="_blank">Read more about Startup Weekend Wellington →</a>
+        </div>
+    </section>
+
+    <footer>
+        <p><a href="terms.html">Terms and Conditions</a></p>
+    </footer>
+</body>
+</html>
